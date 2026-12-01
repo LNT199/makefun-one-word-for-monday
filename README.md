@@ -1,0 +1,1 @@
+# makefun-one-word-for-monday
